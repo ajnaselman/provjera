@@ -144,10 +144,16 @@ body{font-family:'Raleway',sans-serif;color:#222;background:#fff;overflow-x:hidd
   background:#fff;
   color:#111;
 }
-
-/* MEDIA QUERIES */
 @media(max-width:768px){
-  .hamburger { display:flex; }
+  .navbar {
+    padding: 15px 20px;   /* manje paddinga na mobitelu */
+  }
+
+  .hamburger { 
+    display:flex; 
+    position: relative;   /* ostaje uvijek na mjestu */
+    z-index: 1100;
+  }
 
   .nav-links {
     position:absolute;
@@ -158,7 +164,7 @@ body{font-family:'Raleway',sans-serif;color:#222;background:#fff;overflow-x:hidd
     padding:20px;
     border-radius:10px;
     box-shadow:0 4px 12px rgba(0,0,0,0.1);
-    
+
     opacity:0;
     visibility:hidden;
     transform:translateY(-20px);
@@ -175,6 +181,8 @@ body{font-family:'Raleway',sans-serif;color:#222;background:#fff;overflow-x:hidd
   .hero .overlay p { font-size:1rem; }
   .hero .overlay a { padding:10px 24px; font-size:.9rem; }
 }
+
+/* MEDIA QUERIES */
 
 @media(max-width:480px){
   .navbar { padding:10px 15px; }
@@ -439,6 +447,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
 </body>
 </html>
+
 
 
 
